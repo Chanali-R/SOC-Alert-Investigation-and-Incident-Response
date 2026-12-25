@@ -139,8 +139,6 @@ Further investigation is required before determining the full extent and impact 
 
 ## Lessons Learned
 
-## Lessons Learned
-
 1. **Recognising social engineering:** Phishing emails may use attractive promises, such as inheritance claims, combined with urgency to manipulate recipients into disclosing sensitive information.
 
 2. **Identifying suspicious requests:** Requests for banking details through unsolicited emails should be treated with caution and independently verified.
