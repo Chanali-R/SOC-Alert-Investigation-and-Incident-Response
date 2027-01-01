@@ -32,6 +32,35 @@ Identifying a suspicious email is only the beginning of an investigation. Recipi
 
 Evidence should be clearly identified, organised, and referenced in investigation reports to support findings and conclusions.
 
+Investigation 002 – Suspicious Parent-Child Relationship
+
+1. Understanding Process Relationships
+
+Analysing parent-child process relationships can help identify suspicious execution patterns. Legitimate Windows utilities may also be used during malicious activities.
+
+2. Correlating Multiple Alerts
+
+Correlating process IDs across multiple alerts can reveal relationships between seemingly separate activities and help reconstruct a potential attack sequence.
+
+3. Recognising Encoded Data Indicators
+
+The UEsDB Base64 prefix corresponds to the beginning of a ZIP file signature. Recognising such indicators can help identify potentially suspicious encoded data within DNS queries.
+
+4. Understanding DNS-Based Exfiltration
+
+DNS tunneling can be used to transmit encoded information through DNS queries. However, a single suspicious query is not sufficient to confirm an actual tunneling operation or successful data exfiltration.
+
+5. Separating Evidence from Assumptions
+
+Mapping a network share does not independently prove that files were accessed, copied, or exfiltrated. Investigation conclusions must remain within the limits of the available evidence.
+
+6. Identifying Evidence Gaps
+
+Missing DNS, PowerShell, and file-access logs can limit an investigation. Identifying these gaps helps determine what additional telemetry is required.
+
+7. Appropriate Incident Escalation
+
+Suspicious activity involving potentially sensitive resources and external communication should be documented and escalated to the appropriate incident response team for further investigation.
 ---
 
 More lessons will be added as further investigations and practical exercises are completed.
