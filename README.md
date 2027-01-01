@@ -29,7 +29,8 @@ Additional security tools and platforms will be incorporated as investigations p
 SOC-Alert-Investigation-and-Incident-Response/
 │
 ├── investigations/
-│   └── investigation-001.md
+│   ├── investigation-001.md
+│   └── investigation-002.md
 │
 ├── evidence/
 │   └── screenshots/
@@ -43,18 +44,16 @@ SOC-Alert-Investigation-and-Incident-Response/
 
 ## Investigations
 
-## Investigations
-
 This repository documents practical SOC alert investigations, including alert analysis, process correlation, evidence evaluation, incident assessment, and recommended response actions.
 
 | Investigation | Alert | Severity | Focus | Status |
 |---|---|---|---|---|
-| [Investigation 001](investigations/investigation-001.md) | Alert 1000 | Low | Suspicious Email / Phishing Analysis | Completed |
-| [Investigation 002](investigations/investigation-002.md) | Alert 1025 | High | Suspicious Process Relationship / Suspected DNS Exfiltration | In Progress – Escalation Recommended |
+| [Investigation 001](investigations/investigation-001.md) | 1000 | Low | Suspicious Email / Phishing Analysis | Completed |
+| [Investigation 002](investigations/investigation-002.md) | 1025 | High | Suspicious Process Relationship / Suspected DNS Exfiltration | In Progress – Escalation Recommended |
 
 ## Evidence
 
-Supporting screenshots and investigation evidence are maintained in the `evidence/` directory.
+Supporting screenshots and investigation evidence are maintained in the `evidence/` directory and referenced in the relevant investigation reports.
 
 ## Lessons Learned
 
