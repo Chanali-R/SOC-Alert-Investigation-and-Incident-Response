@@ -43,24 +43,14 @@ SOC-Alert-Investigation-and-Incident-Response/
 
 ## Investigations
 
-### Investigation 001 – Suspicious Email from External Domain
+## Investigations
 
-- **Alert ID:** 1000
-- **Category:** Suspected Phishing
-- **Severity:** Low
-- **Status:** In Progress
-- **Environment:** TryHackMe SOC Level 1
+This repository documents practical SOC alert investigations, including alert analysis, process correlation, evidence evaluation, incident assessment, and recommended response actions.
 
-**Investigation Focus:**
-
-- Initial email content analysis
-- Identification of potential phishing indicators
-- Recipient interaction assessment
-- Campaign scope assessment
-- Evidence documentation
-- Investigation findings and recommended response actions
-
-[View Investigation 001](investigations/investigation-001.md)
+| Investigation | Alert | Severity | Focus | Status |
+|---|---|---|---|---|
+| [Investigation 001](investigations/investigation-001.md) | Alert 1000 | Low | Suspicious Email / Phishing Analysis | Completed |
+| [Investigation 002](investigations/investigation-002.md) | Alert 1025 | High | Suspicious Process Relationship / Suspected DNS Exfiltration | In Progress – Escalation Recommended |
 
 ## Evidence
 
